@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules
+
+# PHP dependencies (chỉ nếu bạn dùng volume mount thay vì copy)
+vendor
+
+# Environment files
+.env
+.env.* 
+
+# Git
+.git
+.gitignore
+
+# Laravel specific
+storage/*.key
+storage/*.log
+storage/debugbar
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+
+# IDE
+.idea
+.vscode
+
+# OS files
+.DS_Store
+Thumbs.db
